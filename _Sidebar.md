@@ -1,6 +1,6 @@
 **Wiki Proyecto 1 IE0724**
 
-* [Inicio](https://github.com/robz25/Proyecto1_IE0724/wiki/Inicio)
+* [Inicio](https://github.com/robz25/Proyecto1_IE0724/wiki)
 
 **Contenidos**
 
