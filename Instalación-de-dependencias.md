@@ -1,5 +1,5 @@
-#instalar cgal:
+#instalar cgal:  
 sudo apt install libcgal-dev -y
 
-#instalar Qt:
+#instalar Qt:  
 sudo apt install libcgal-qt5-dev -y
