@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/robz25/Proyecto1_IE0724/wiki/_new)
 
-**Contenidos
+**Contenidos**
 
 * [Inicio]()
 * [Requisitos del sistema](https://github.com/robz25/Proyecto1_IE0724/wiki)
