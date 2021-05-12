@@ -31,7 +31,7 @@ Pasos a seguir con una instalación limpia de ubuntu 20.04 mínima.
      ```
      cd ~/Proyecto1_IE0724
      cmake -B build -DCMAKE_BUILD_TYPE=Release
-     make
+     cmake --build build --config Release
      ```
    - Ejecutar el Proyecto:
      ```
