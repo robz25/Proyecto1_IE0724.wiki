@@ -5,7 +5,7 @@ Pasos a seguir con una instalación limpia de ubuntu 20.04 mínima.
  - En una terminal.
    - Instalar programas y librerías requeridas:
      ```
-     sudo apt install -y build-esential make cmake git
+     sudo apt install -y build-essential make cmake git
      sudo apt install -y libgmp-dev libmpfr-dev libboost-dev libcgal-qt5-dev
      ```
    - Descargar y descomprimir CGAL 5.2.1:
