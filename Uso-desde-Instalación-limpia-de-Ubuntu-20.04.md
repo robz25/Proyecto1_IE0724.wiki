@@ -3,25 +3,16 @@ Pasos a seguir con una instalación limpia de ubuntu 20.04 mínima.
  - Se requiere interfaz gráfica, se usa la interfaz por defecto, gnome.
  - Instalar todas las actualizaciones.
  - En una terminal.
-
-   - Ir al directorio home del usuario: 
+   - Instalar programas y librerías requqeridas:
      ```
-     ```
-   - Descargar CGAL 5.2.1:
-     ```
-     wget https://github.com/CGAL/cgal/releases/download/v5.2.1/CGAL-5.2.1.zip
-     ```
-   - Descomprimir CGAL: 
-     ```
-     unzip CGAL-5.2.1.zip
-     ```
-   - Instalar build-essential, make y cmake:
-     ```
-     sudo apt install -y build-esential make cmake
-     ```
-   - Instalar libgmp-dev, libmpfr-dev, libboost-dev, libcgal-qt5-dev:
-     ```
+     sudo apt install -y build-esential make cmake git
      sudo apt install -y libgmp-dev libmpfr-dev libboost-dev libcgal-qt5-dev
+     ```
+   - Descargar y descomprimir CGAL 5.2.1:
+     ```
+     cd ~
+     wget https://github.com/CGAL/cgal/releases/download/v5.2.1/CGAL-5.2.1.zip
+     unzip CGAL-5.2.1.zip
      ```
    - Compilar e instalar CGAL 5.2.1:
      ```
@@ -34,7 +25,6 @@ Pasos a seguir con una instalación limpia de ubuntu 20.04 mínima.
    - Descargar el proyecto:
      ```
      cd ~
-     sudo apt install -y git ; instalar git
      git clone https://github.com/robz25/Proyecto1_IE0724.git
      ```
    - Compilar el proyecto:
