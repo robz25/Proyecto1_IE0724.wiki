@@ -16,10 +16,9 @@ Pasos a seguir con una instalación limpia de ubuntu 20.04 mínima.
      ```
    - Compilar e instalar CGAL 5.2.1:
      ```
-     mkdir -p ~/CGAL-5.2.1/build
-     cd ~/CGAL-5.2.1/build
-     cmake -DCGAL_HEADER_ONLY=OFF -DCMAKE_BUILD_TYPE=Release ..
-     make
+     cd ~/CGAL-5.2.1
+     cmake -B build -DCGAL_HEADER_ONLY=OFF -DCMAKE_BUILD_TYPE=Release
+     cmake --build build --config Release
      sudo make install
      ```
    - Descargar el proyecto:
