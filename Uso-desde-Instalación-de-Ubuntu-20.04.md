@@ -6,7 +6,6 @@ Pasos a seguir con una instalación limpia de ubuntu 20.04 mínima.
 
    - Ir al directorio home del usuario: 
      ```
-     cd ~
      ```
    - Descargar CGAL 5.2.1:
      ```
