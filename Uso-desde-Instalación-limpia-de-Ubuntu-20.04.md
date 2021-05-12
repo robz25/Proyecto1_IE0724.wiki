@@ -36,5 +36,5 @@ Pasos a seguir con una instalación limpia de ubuntu 20.04 mínima.
    - Ejecutar el proyecto:
      ```
      cd ~/Proyecto1_IE0724/build
-     ./Proyecto ../puntos.txt
+     ./Proyecto1 ../puntos.txt
      ```
