@@ -3,7 +3,7 @@ Pasos a seguir con una instalación limpia de ubuntu 20.04 mínima.
  - Se requiere interfaz gráfica, se usa la interfaz por defecto, gnome.
  - Instalar todas las actualizaciones.
  - En una terminal.
-   - Instalar programas y librerías requqeridas:
+   - Instalar programas y librerías requeridas:
      ```
      sudo apt install -y build-esential make cmake git
      sudo apt install -y libgmp-dev libmpfr-dev libboost-dev libcgal-qt5-dev
