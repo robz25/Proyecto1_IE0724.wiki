@@ -19,6 +19,7 @@ Pasos a seguir con una instalación limpia de ubuntu 20.04 mínima.
      cd ~/CGAL-5.2.1
      cmake -B build -DCGAL_HEADER_ONLY=OFF -DCMAKE_BUILD_TYPE=Release
      cmake --build build --config Release
+     cd build
      sudo make install
      ```
    - Descargar el proyecto:
